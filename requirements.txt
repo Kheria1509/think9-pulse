@@ -1,0 +1,6 @@
+# requirements.txt
+# The Think9 Pulse demo runs on the Python standard library alone — no install needed.
+# Uncomment below ONLY if you want to switch the classification agent to a live LLM
+# (set OPENAI_API_KEY as well).
+
+# openai>=1.0.0

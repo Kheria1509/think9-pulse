@@ -1,0 +1,38 @@
+[
+  { "id": "f001", "brand": "GlowRoots", "source": "amazon_review", "rating": 1, "timestamp": "2026-08-10T09:12:00", "text": "The serum bottle arrived leaking and half empty. Packaging is terrible and the pump doesn't work at all. Waste of money." },
+  { "id": "f002", "brand": "GlowRoots", "source": "amazon_review", "rating": 2, "timestamp": "2026-08-10T11:40:00", "text": "Broke me out badly within two days. My skin is burning and red. Something in the formulation is way too harsh for Indian skin." },
+  { "id": "f003", "brand": "GlowRoots", "source": "instagram_comment", "rating": null, "timestamp": "2026-08-11T08:05:00", "text": "Same here, the new batch smells chemical and caused irritation. Please fix this ASAP." },
+  { "id": "f004", "brand": "GlowRoots", "source": "support_chat", "rating": null, "timestamp": "2026-08-11T10:22:00", "text": "Third customer today complaining the serum pump is jammed and leaking during transit." },
+  { "id": "f005", "brand": "GlowRoots", "source": "amazon_review", "rating": 5, "timestamp": "2026-08-09T18:00:00", "text": "Honestly glowing skin in a week. The vitamin C actually works and absorbs fast. Repurchasing for sure." },
+  { "id": "f006", "brand": "GlowRoots", "source": "amazon_review", "rating": 2, "timestamp": "2026-08-11T14:00:00", "text": "Delivery took 12 days and the box was crushed. The product inside leaked everywhere." },
+
+  { "id": "f007", "brand": "NimbleNosh", "source": "amazon_review", "rating": 2, "timestamp": "2026-08-10T13:00:00", "text": "The protein bars were stale and hard. Expiry date was only two weeks away when it arrived." },
+  { "id": "f008", "brand": "NimbleNosh", "source": "twitter", "rating": null, "timestamp": "2026-08-11T09:30:00", "text": "Love the taste of the peanut butter bars but the wrapper tears badly and crumbs go everywhere. Small fix, big win." },
+  { "id": "f009", "brand": "NimbleNosh", "source": "amazon_review", "rating": 5, "timestamp": "2026-08-08T20:15:00", "text": "Best clean-label snack I have found in India. No maida, actually filling, great macros. Please launch more flavours!" },
+  { "id": "f010", "brand": "NimbleNosh", "source": "support_chat", "rating": null, "timestamp": "2026-08-11T12:45:00", "text": "Customer reports the chocolate bars melted into a mess. Cold-chain shipping is failing in this heat." },
+  { "id": "f011", "brand": "NimbleNosh", "source": "amazon_review", "rating": 4, "timestamp": "2026-08-09T16:10:00", "text": "Tasty and healthy, but a bit overpriced compared to competitors for the quantity you get." },
+  { "id": "f012", "brand": "NimbleNosh", "source": "instagram_comment", "rating": null, "timestamp": "2026-08-11T19:00:00", "text": "Would love a millet-based version. So many people asking for it in the comments." },
+
+  { "id": "f013", "brand": "PureSip", "source": "amazon_review", "rating": 1, "timestamp": "2026-08-11T07:20:00", "text": "The cold brew bottles arrived with broken seals and one had mold. This is a serious hygiene and safety issue." },
+  { "id": "f014", "brand": "PureSip", "source": "support_chat", "rating": null, "timestamp": "2026-08-11T08:50:00", "text": "Two customers reporting mold inside the bottle cap. Escalating as a possible batch contamination." },
+  { "id": "f015", "brand": "PureSip", "source": "twitter", "rating": null, "timestamp": "2026-08-11T11:15:00", "text": "Found mould in my PureSip bottle. Absolutely disgusting. Health hazard. @PureSip explain." },
+  { "id": "f016", "brand": "PureSip", "source": "amazon_review", "rating": 5, "timestamp": "2026-08-07T22:00:00", "text": "Smooth, not too sweet, perfect kick in the morning. The glass bottle feels premium." },
+  { "id": "f017", "brand": "PureSip", "source": "amazon_review", "rating": 3, "timestamp": "2026-08-10T15:30:00", "text": "Good coffee but the subscription billing charged me twice this month. Support was slow to respond." },
+
+  { "id": "f018", "brand": "FreshFold", "source": "amazon_review", "rating": 2, "timestamp": "2026-08-10T10:00:00", "text": "The detergent pods dissolve poorly in cold water and leave white residue on dark clothes." },
+  { "id": "f019", "brand": "FreshFold", "source": "instagram_comment", "rating": null, "timestamp": "2026-08-11T13:20:00", "text": "The lavender scent is amazing and lasts long. Best part of my laundry day honestly." },
+  { "id": "f020", "brand": "FreshFold", "source": "amazon_review", "rating": 1, "timestamp": "2026-08-11T14:45:00", "text": "Caused a rash on my toddler's clothes. The formulation may have an allergen not listed on the label." },
+  { "id": "f021", "brand": "FreshFold", "source": "support_chat", "rating": null, "timestamp": "2026-08-11T16:00:00", "text": "Customer says pod packaging bag zip-lock broke and pods hardened into a clump." },
+  { "id": "f022", "brand": "FreshFold", "source": "amazon_review", "rating": 4, "timestamp": "2026-08-09T09:00:00", "text": "Works great on stains, value for money, but delivery was delayed by a week." },
+
+  { "id": "f023", "brand": "ZenLeaf", "source": "amazon_review", "rating": 5, "timestamp": "2026-08-08T07:30:00", "text": "The chamomile blend actually helps me sleep. Beautiful packaging, feels like a gift every time." },
+  { "id": "f024", "brand": "ZenLeaf", "source": "amazon_review", "rating": 2, "timestamp": "2026-08-10T18:00:00", "text": "Tea bags were torn and loose leaves spilled all over the tin. Poor packaging quality control." },
+  { "id": "f025", "brand": "ZenLeaf", "source": "twitter", "rating": null, "timestamp": "2026-08-11T20:10:00", "text": "Third order and the flavour is inconsistent batch to batch. One was bland, one was bitter." },
+  { "id": "f026", "brand": "ZenLeaf", "source": "instagram_comment", "rating": null, "timestamp": "2026-08-11T21:00:00", "text": "Please make a caffeine-free green tea version. So many of us want it!" },
+
+  { "id": "f027", "brand": "BareBloom", "source": "amazon_review", "rating": 1, "timestamp": "2026-08-11T06:00:00", "text": "The lipstick melted completely in the courier bag. Unusable. This keeps happening every summer order." },
+  { "id": "f028", "brand": "BareBloom", "source": "support_chat", "rating": null, "timestamp": "2026-08-11T09:00:00", "text": "Several customers reporting melted lip products due to heat during last-mile delivery." },
+  { "id": "f029", "brand": "BareBloom", "source": "amazon_review", "rating": 5, "timestamp": "2026-08-06T12:00:00", "text": "Gorgeous shades for Indian skin tones, long lasting and non-drying. Finally a brand that gets it." },
+  { "id": "f030", "brand": "BareBloom", "source": "instagram_comment", "rating": null, "timestamp": "2026-08-11T17:30:00", "text": "The shade range is stunning but I wish there were more matte options for oily skin." },
+  { "id": "f031", "brand": "BareBloom", "source": "amazon_review", "rating": 3, "timestamp": "2026-08-10T19:45:00", "text": "Nice product but the price went up 20% without notice and quantity feels smaller now." }
+]

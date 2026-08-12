@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Think9 Pulse — Submission</title>
+<style>
+  :root {
+    --paper:#faf7f1; --panel:#ffffff; --ink:#1b1a17; --ink-soft:#6c675e;
+    --hair:#e7e1d6; --hair-soft:#f0ebe1; --accent:#8a2e12;
+    --serif:"Georgia","Times New Roman",serif;
+    --sans:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --mono:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;
+  }
+  * { box-sizing:border-box; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  html,body { margin:0; background:var(--paper); color:var(--ink);
+    font-family:var(--sans); font-size:14.5px; line-height:1.6; }
+  .sheet { max-width:900px; margin:0 auto; padding:56px 44px 72px; }
+
+  .eyebrow { font-size:12px; letter-spacing:3px; text-transform:uppercase;
+    color:var(--ink-soft); margin:0 0 14px; }
+  h1 { font-family:var(--serif); font-weight:600; font-size:40px; line-height:1.08;
+    letter-spacing:-.5px; margin:0 0 14px; }
+  .lede { color:var(--ink-soft); font-size:15px; margin:0; max-width:64ch; }
+  .cover { border-bottom:1px solid var(--ink); padding-bottom:30px; margin-bottom:40px; }
+  .cover .meta { margin-top:18px; font-size:12.5px; color:var(--ink-soft);
+    letter-spacing:.3px; }
+
+  h2 { font-family:var(--serif); font-weight:600; font-size:15px; letter-spacing:2px;
+    text-transform:uppercase; margin:0 0 8px; }
+  .rule { height:1px; background:var(--hair); margin:0 0 20px; }
+  section { margin-bottom:44px; }
+  p { margin:0 0 14px; }
+  strong { color:var(--ink); }
+  .num { font-family:var(--serif); color:var(--accent); }
+
+  .pipeline { display:flex; align-items:stretch; gap:0; margin:6px 0 8px; }
+  .stage { flex:1; background:var(--panel); border:1px solid var(--hair);
+    border-radius:2px; padding:12px 10px; text-align:center; }
+  .stage .k { font-family:var(--serif); color:var(--accent); font-size:15px; }
+  .stage .t { font-size:11px; letter-spacing:.4px; margin-top:4px; }
+  .stage .d { font-size:10px; color:var(--ink-soft); margin-top:3px; line-height:1.35; }
+  .arrow { align-self:center; color:var(--ink-soft); padding:0 6px; font-size:13px; }
+
+  .callout { border-left:3px solid var(--accent); background:var(--panel);
+    border:1px solid var(--hair); border-left:3px solid var(--accent);
+    border-radius:2px; padding:14px 18px; margin:18px 0; font-size:13.5px; }
+
+  figure { margin:0 0 26px; break-inside:avoid; }
+  .shot { border:1px solid var(--hair); border-radius:3px; overflow:hidden;
+    background:var(--panel); }
+  .shot img { display:block; width:100%; }
+  figcaption { font-size:12px; color:var(--ink-soft); margin-top:8px;
+    letter-spacing:.2px; }
+
+  .code-figure { margin:0 0 26px; break-inside:avoid; }
+  .editor { background:#1c1b19; border-radius:6px; overflow:hidden;
+    box-shadow:0 1px 0 var(--hair); }
+  .chrome { display:flex; align-items:center; gap:6px; padding:9px 12px;
+    background:#26241f; }
+  .chrome .tl { width:9px; height:9px; border-radius:50%; background:#4a463f; }
+  .chrome .fname { margin-left:10px; color:#c9c2b4; font-family:var(--mono);
+    font-size:11.5px; letter-spacing:.3px; }
+  pre { margin:0; padding:14px 16px; overflow:auto; }
+  code { font-family:var(--mono); font-size:11.5px; line-height:1.55; color:#e7e2d6;
+    white-space:pre; }
+  .code-figure figcaption p { margin:6px 0 0; color:var(--ink); font-size:13px; }
+  .tag { display:inline-block; min-width:44px; font-size:10px; letter-spacing:1px;
+    text-transform:uppercase; color:var(--accent); font-weight:700; margin-right:8px; }
+
+  table { width:100%; border-collapse:collapse; font-size:13px; background:var(--panel);
+    border:1px solid var(--hair); margin-top:6px; }
+  th,td { padding:9px 12px; text-align:left; border-bottom:1px solid var(--hair-soft);
+    vertical-align:top; }
+  th { font-size:10.5px; letter-spacing:1px; text-transform:uppercase;
+    color:var(--ink-soft); }
+  tr:last-child td { border-bottom:0; }
+
+  footer { border-top:1px solid var(--hair); padding-top:18px; color:var(--ink-soft);
+    font-size:11.5px; }
+  .page-break { break-before:page; }
+  @media print { .sheet { padding:26px 10px; max-width:none; } }
+</style></head>
+<body>
+<div class="sheet">
+
+  <div class="cover">
+    <p class="eyebrow">Think9 · AI &amp; Intelligence Challenge</p>
+    <h1>Think9 Pulse</h1>
+    <p class="lede">An autonomous, multi-agent Customer Feedback &amp; Product
+      Quality Hub — a single central intelligence layer that reads every review,
+      support chat and social signal across all 30+ brands, every day, and turns
+      the noise into a ranked, owner-assigned action queue.</p>
+    <p class="meta">Track 5, extended into a portfolio platform · working prototype +
+      architecture + 30-day plan · generated 12 Aug 2026</p>
+  </div>
+
+  <section>
+    <h2>The Problem &amp; Opportunity</h2>
+    <div class="rule"></div>
+    <p>With one brand, the founder reads the reviews. With <strong>30+</strong>,
+      customer truth is buried across Amazon, Flipkart, Instagram, WhatsApp
+      support, X and D2C reviews — thousands of signals a day, in Hinglish, in
+      dozens of formats. So defects surface late (a mold contamination is found
+      when the 1-star reviews pile up), signal stays siloed per brand (the same
+      failing packaging vendor looks isolated), and growth hooks — "please launch
+      a millet version" said by 200 people — evaporate.</p>
+    <p>This needs an <strong>agentic system, not a dashboard</strong>: the input
+      is high-volume, multilingual free text that must be understood (intent,
+      severity, safety risk), clustered across brands and channels, and routed to
+      the right team with a recommended action — continuously, with no human in
+      the read loop.</p>
+    <div class="callout"><strong>The win:</strong> time-to-detect a product defect
+      drops from <span class="num">days</span> to <span class="num">minutes</span>,
+      and every brand feeds one compounding, portfolio-wide quality &amp; demand
+      memory.</div>
+  </section>
+
+  <section>
+    <h2>System Architecture &amp; Workflow</h2>
+    <div class="rule"></div>
+    <p>Think9 Pulse is a chain of specialized agents — each does one job and hands
+      a richer object to the next, so every stage is testable, swappable and
+      scalable on its own.</p>
+    <div class="pipeline">
+      <div class="stage"><div class="k">1</div><div class="t">Ingestion</div><div class="d">normalize every source to one schema</div></div>
+      <div class="arrow">&rarr;</div>
+      <div class="stage"><div class="k">2</div><div class="t">Classification</div><div class="d">sentiment · category · severity · themes</div></div>
+      <div class="arrow">&rarr;</div>
+      <div class="stage"><div class="k">3</div><div class="t">Aggregation</div><div class="d">cluster by brand × category × channel</div></div>
+      <div class="arrow">&rarr;</div>
+      <div class="stage"><div class="k">4</div><div class="t">Triage</div><div class="d">P0 / P1 / Growth + owner + action</div></div>
+      <div class="arrow">&rarr;</div>
+      <div class="stage"><div class="k">5</div><div class="t">Reporting</div><div class="d">digest + dashboard + routing</div></div>
+    </div>
+    <p style="font-size:12.5px;color:var(--ink-soft);margin-top:10px">A
+      human-in-the-loop checkpoint sits before any customer-facing action (public
+      reply, refund wave, recall). A portfolio quality memory persists issue
+      clusters so recurring vendor/defect patterns are caught across brands.</p>
+  </section>
+
+  <section>
+    <h2>The Live System — Actual Web Page</h2>
+    <div class="rule"></div>
+    <p>Running <code style="font-family:var(--mono);font-size:12px">python main.py</code>
+      on a realistic 31-signal, 6-brand dataset produces this dashboard. It
+      autonomously flagged a <strong>PureSip mold contamination</strong>
+      corroborated across support + Amazon + X as a P0, caught a cross-brand
+      <strong>cold-chain melt</strong> pattern, and surfaced a
+      <strong>millet-variant demand signal</strong> for the roadmap.</p>
+    <figure>
+      <div class="shot"><img src="dashboard.png" alt="Think9 Pulse dashboard screenshot"></div>
+      <figcaption>Screenshot of the generated dashboard (output/report.html) — header,
+        KPI strip and the autonomous P0/P1/Growth action queue.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>Inside the Codebase — What &amp; Why</h2>
+    <div class="rule"></div>
+    <p>Five excerpts from the actual prototype (<code style="font-family:var(--mono);font-size:12px">src/think9_pulse/</code>)
+      that carry the core ideas.</p>
+    
+    <figure class="code-figure">
+      <div class="editor">
+        <div class="chrome"><span class="tl"></span><span class="tl"></span>
+          <span class="tl"></span><span class="fname">schema.py</span></div>
+        <pre><code>@dataclass
+class Feedback:
+    &quot;&quot;&quot;A single normalized feedback item plus enrichment added by agents.&quot;&quot;&quot;
+
+    id: str
+    brand: str
+    source: str
+    text: str
+    timestamp: datetime
+    rating: Optional[int] = None
+
+    # Enrichment fields (populated by the Classification agent).
+    sentiment: Optional[str] = None
+    category: Optional[str] = None
+    severity: int = 0  # 1 (minor) .. 5 (critical / safety)
+    themes: list[str] = field(default_factory=list)
+    is_growth_hook: bool = False
+
+    def to_dict(self) -&gt; dict:
+        d = asdict(self)
+        d[&quot;timestamp&quot;] = self.timestamp.isoformat()
+        return d</code></pre>
+      </div>
+      <figcaption>
+        <p><span class="tag">What</span>One unified object that every brand and every channel (Amazon, support chat, Instagram, X) is normalized into, with slots for the enrichment agents add later.</p>
+        <p><span class="tag">Why</span>At 30+ brands, integration is the hard part. Collapsing everything to a single contract turns cross-brand aggregation into a simple grouping key instead of a bespoke pipeline per source.</p>
+      </figcaption>
+    </figure>
+    <figure class="code-figure">
+      <div class="editor">
+        <div class="chrome"><span class="tl"></span><span class="tl"></span>
+          <span class="tl"></span><span class="fname">agents/classifier.py</span></div>
+        <pre><code>    # severity 1-5
+    severity = 1
+    if fb.sentiment == &quot;negative&quot;:
+        severity = 2 + min(neg, 2)  # 2..4
+    if category in {&quot;formulation_safety&quot;, &quot;cold_chain&quot;}:
+        severity = max(severity, 4)
+    if any(k in text for k in (&quot;mold&quot;, &quot;mould&quot;, &quot;contamination&quot;, &quot;hazard&quot;,
+                               &quot;rash&quot;, &quot;allergen&quot;, &quot;burning&quot;)):
+        severity = 5  # safety / health -&gt; critical
+    if fb.sentiment == &quot;positive&quot;:
+        severity = 1
+    fb.severity = severity</code></pre>
+      </div>
+      <figcaption>
+        <p><span class="tag">What</span>Rule-based severity scoring that force-escalates any health/safety language (mold, allergen, rash, contamination) straight to 5.</p>
+        <p><span class="tag">Why</span>A safety issue must never wait for a volume spike to be noticed. The rules are explainable and run offline, so the system keeps triaging even if the LLM API is down.</p>
+      </figcaption>
+    </figure>
+    <figure class="code-figure">
+      <div class="editor">
+        <div class="chrome"><span class="tl"></span><span class="tl"></span>
+          <span class="tl"></span><span class="fname">agents/aggregator.py</span></div>
+        <pre><code>    @property
+    def priority(self) -&gt; float:
+        # Volume x severity, with a multiplier when many channels light up
+        # at once (cross-source corroboration =&gt; more likely a real defect).
+        channel_boost = 1 + 0.25 * (len(self.sources) - 1)
+        return round(self.count * self.max_severity * channel_boost, 2)</code></pre>
+      </div>
+      <figcaption>
+        <p><span class="tag">What</span>The priority score multiplies volume x severity, then boosts it when the same issue appears on multiple channels at once.</p>
+        <p><span class="tag">Why</span>Three identical complaints across Amazon + support + Twitter is a far stronger defect signal than three on one channel. Corroboration is what separates a real recall-worthy issue from noise.</p>
+      </figcaption>
+    </figure>
+    <figure class="code-figure">
+      <div class="editor">
+        <div class="chrome"><span class="tl"></span><span class="tl"></span>
+          <span class="tl"></span><span class="fname">agents/triage.py</span></div>
+        <pre><code>        if issue.category == &quot;growth_signal&quot; or (
+            issue.positive &gt; issue.negative and issue.category == &quot;growth_signal&quot;
+        ):
+            level = &quot;GROWTH&quot;
+            headline = f&quot;Demand signal for {issue.brand}: {issue.count} customers requesting more&quot;
+        elif issue.max_severity &gt;= 5 or (
+            issue.max_severity &gt;= 4 and len(issue.sources) &gt;= 2 and issue.count &gt;= 3
+        ):
+            level = &quot;P0&quot;
+            ch = len(issue.sources)
+            ch_word = &quot;channel&quot; if ch == 1 else &quot;channels&quot;
+            rep_word = &quot;report&quot; if issue.count == 1 else &quot;reports&quot;
+            headline = (
+                f&quot;URGENT: {issue.brand} {issue.category.replace(&#x27;_&#x27;, &#x27; &#x27;)} &quot;
+                f&quot;spike across {ch} {ch_word} ({issue.count} {rep_word})&quot;
+            )
+        elif issue.negative &gt;= 2:
+            level = &quot;P1&quot;
+            headline = (
+                f&quot;{issue.brand} {issue.category.replace(&#x27;_&#x27;, &#x27; &#x27;)}: &quot;
+                f&quot;{issue.negative} negative reports&quot;
+            )
+        else:
+            continue  # not alert-worthy</code></pre>
+      </div>
+      <figcaption>
+        <p><span class="tag">What</span>The autonomous triage policy that sorts every issue cluster into P0 (urgent), P1 (review) or GROWTH, and drops anything not worth an alert.</p>
+        <p><span class="tag">Why</span>This is the layer that turns thousands of raw signals into a short, owner-assigned action queue every morning — the core &#x27;days to minutes&#x27; speed win.</p>
+      </figcaption>
+    </figure>
+    <figure class="code-figure">
+      <div class="editor">
+        <div class="chrome"><span class="tl"></span><span class="tl"></span>
+          <span class="tl"></span><span class="fname">llm.py</span></div>
+        <pre><code>    @property
+    def is_live(self) -&gt; bool:
+        return self._client is not None
+
+    def classify(self, prompt: str) -&gt; Optional[dict]:
+        &quot;&quot;&quot;Return a parsed JSON dict from the model, or None to signal fallback.&quot;&quot;&quot;
+        if not self._client:
+            return None</code></pre>
+      </div>
+      <figcaption>
+        <p><span class="tag">What</span>A single LLM interface with a transparent offline fallback: no key -&gt; the rule engine runs; key present -&gt; a model does the classification.</p>
+        <p><span class="tag">Why</span>Zero-dependency demo today, and swapping GPT-4o / Claude / a fine-tuned Think9 model in production is a one-line change that never touches agent logic.</p>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>Implementation Plan</h2>
+    <div class="rule"></div>
+    <table>
+      <tr><th>Layer</th><th>Choice</th><th>Why</th></tr>
+      <tr><td>Connectors</td><td>Python + Airbyte / webhooks</td><td>Pull Amazon/Flipkart/social/support into one bus</td></tr>
+      <tr><td>Streaming</td><td>Kafka / SQS + Lambda</td><td>Continuous, decoupled, scales per brand</td></tr>
+      <tr><td>Orchestration</td><td>LangGraph / state machine</td><td>Deterministic multi-agent chaining with retries</td></tr>
+      <tr><td>LLM</td><td>GPT-4o-mini + fine-tuned Hinglish model</td><td>Two-speed: cheap first pass, model on ambiguity</td></tr>
+      <tr><td>Memory</td><td>Postgres + pgvector</td><td>Portfolio defect / vendor recurrence memory</td></tr>
+      <tr><td>Actions</td><td>Slack · Jira · PagerDuty</td><td>Route to owning teams with HITL approval</td></tr>
+    </table>
+
+    <p style="margin-top:20px"><strong>30-day roadmap.</strong>
+      <strong>Wk1</strong> — schema + 2 connectors + classifier on one pilot brand,
+      daily Slack digest. <strong>Wk2</strong> — social connectors, fine-tune the
+      Hinglish classifier, target ≥95% safety recall. <strong>Wk3</strong> —
+      multi-tenant across 5–8 brands, stand up the quality memory, auto-open Jira
+      + PagerDuty for P0. <strong>Wk4</strong> — dashboard, human-approval
+      workflow, shadow week measuring time-to-detect, then &lt;1-day brand
+      onboarding toward all 30+.</p>
+    <div class="callout"><strong>MVP metrics:</strong> median time-to-detect
+      &lt; 30 min · ≥95% safety recall · ≥1 recurring cross-brand vendor issue
+      caught · daily digest adopted by every brand lead.</div>
+  </section>
+
+  <footer>
+    Think9 Pulse · Autonomous Customer Feedback &amp; Product Quality Hub ·
+    prototype runs on the Python standard library with zero API keys ·
+    signals → classify → cluster → triage → route, human-in-the-loop before action.
+  </footer>
+</div>
+</body></html>
